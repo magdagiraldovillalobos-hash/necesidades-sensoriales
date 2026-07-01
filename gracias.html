@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Bienvenidos! — Kit de Apoyo Sensorial · Tu Mundo Mi Mundo</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--text-primary:#111827;--text-secondary:#6b7280;--text-muted:#9ca3af;--surface-2:#ffffff;--surface-1:#f9fafb;--border:rgba(0,0,0,0.1);--radius:8px}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#f0f2f5;min-height:100vh;padding:1.5rem 1rem 3rem;color:var(--text-primary)}
+.wrap{max-width:480px;margin:0 auto}
+.stripe{display:flex;height:5px;border-radius:4px;overflow:hidden;margin-bottom:24px}
+.stripe div{flex:1}
+.card{background:#fff;border:0.5px solid var(--border);border-radius:12px;padding:20px;margin-bottom:12px}
+.card-kit{background:rgba(69,131,206,0.05);border:1.5px solid rgba(69,131,206,0.35);border-radius:12px;padding:20px;margin-bottom:12px}
+.label{font-size:11px;font-weight:500;color:var(--text-muted);letter-spacing:0.05em;margin-bottom:8px}
+.copy-row{display:flex;align-items:center;gap:8px;background:var(--surface-1);border:0.5px solid var(--border);border-radius:8px;padding:10px 12px}
+.copy-row span{flex:1;font-size:13px;color:var(--text-primary);word-break:break-all}
+.icon-btn{flex-shrink:0;width:32px;height:32px;border:0.5px solid var(--border);border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px;border-radius:8px;background:#ECE000;color:#193A61;border:0.5px solid rgba(0,0,0,0.08);font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;margin-top:14px;font-family:inherit}
+.cta:hover{background:#d4cc00}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;border-radius:8px;background:#25D366;color:#fff;font-size:13px;font-weight:500;text-decoration:none}
+.step{display:flex;align-items:flex-start;gap:10px;padding:9px 0}
+.step+.step{border-top:0.5px solid var(--border)}
+.num{width:22px;height:22px;border-radius:50%;background:#ECE000;color:#193A61;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.feature{display:flex;align-items:flex-start;gap:10px;padding:7px 0}
+.feature+.feature{border-top:0.5px solid rgba(69,131,206,0.15)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="stripe">
+    <div style="background:#4583CE"></div>
+    <div style="background:#2FDB85"></div>
+    <div style="background:#ECE000"></div>
+    <div style="background:#FF799F"></div>
+  </div>
+
+  <div style="text-align:center;padding:0 0 20px">
+    <img src="data:image/webp;base64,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" alt="Tu Mundo Mi Mundo" style="width:72px;height:72px;display:block;margin:0 auto 12px">
+    <p style="font-size:20px;font-weight:700;color:#4583CF;margin:0 0 10px;letter-spacing:0.01em">Tu Mundo Mi Mundo</p>
+    <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(47,219,133,0.15);border:0.5px solid rgba(47,219,133,0.45);border-radius:20px;padding:5px 14px;margin-bottom:14px">
+      <i class="ti ti-circle-check" style="font-size:15px;color:#157c49"></i>
+      <span style="font-size:12px;font-weight:500;color:#157c49">Compra confirmada</span>
+    </div>
+    <p style="font-size:22px;font-weight:700;margin:0 0 4px">¡Bienvenidos!</p>
+    <p style="font-size:14px;color:var(--text-secondary);line-height:1.6">Ya tienes acceso a tu <strong style="color:#2b61a3">Kit de Apoyo Sensorial</strong>.</p>
+  </div>
+
+  <div class="card-kit">
+    <div style="display:flex;align-items:center;gap:6px;margin-bottom:10px">
+      <i class="ti ti-briefcase" style="font-size:16px;color:#2b61a3"></i>
+      <span style="font-size:12px;font-weight:500;color:#2b61a3;letter-spacing:0.04em">KIT DE APOYO SENSORIAL</span>
+    </div>
+    <p style="font-size:17px;font-weight:600;margin:0 0 6px">Herramienta de apoyo sensorial</p>
+    <p style="font-size:13px;color:var(--text-secondary);line-height:1.6;margin:0 0 14px">Identifica las necesidades sensoriales de tu hijo/a en el momento y elige el protocolo de apoyo correcto — en segundos.</p>
+
+    <div style="margin-bottom:16px">
+      <div class="feature">
+        <i class="ti ti-check" style="font-size:14px;color:#157c49;flex-shrink:0;margin-top:1px"></i>
+        <span style="font-size:13px;color:var(--text-secondary)">7 estados sensoriales identificados</span>
+      </div>
+      <div class="feature">
+        <i class="ti ti-check" style="font-size:14px;color:#157c49;flex-shrink:0;margin-top:1px"></i>
+        <span style="font-size:13px;color:var(--text-secondary)">6 circuitos de regulación paso a paso</span>
+      </div>
+      <div class="feature">
+        <i class="ti ti-check" style="font-size:14px;color:#157c49;flex-shrink:0;margin-top:1px"></i>
+        <span style="font-size:13px;color:var(--text-secondary)">Estrategias de autorregulación para el cuidador</span>
+      </div>
+    </div>
+
+    <div class="label">CLAVE DE ACCESO</div>
+    <div class="copy-row" style="background:#fff">
+      <i class="ti ti-lock" style="font-size:15px;color:var(--text-muted);flex-shrink:0"></i>
+      <span>Tmmm2026*</span>
+      <button class="icon-btn" onclick="copyText('Tmmm2026*','pw-icon','pw-msg')" title="Copiar clave" aria-label="Copiar clave">
+        <i id="pw-icon" class="ti ti-copy" style="font-size:14px;color:#6b7280"></i>
+      </button>
+    </div>
+    <div id="pw-msg" style="display:none;font-size:12px;color:#157c49;margin-top:6px;text-align:center">
+      <i class="ti ti-check"></i> Clave copiada
+    </div>
+
+    <a href="https://magdagiraldovillalobos-hash.github.io/necesidades-sensoriales" target="_blank" class="cta">
+      <i class="ti ti-player-play" style="font-size:16px"></i>
+      Abrir el kit ahora
+    </a>
+  </div>
+
+  <div class="card">
+    <div class="label">CÓMO EMPEZAR</div>
+    <div class="step">
+      <div class="num">1</div>
+      <div>
+        <p style="font-size:13px;font-weight:500;margin:0 0 2px">Abre el kit</p>
+        <p style="font-size:12px;color:var(--text-secondary);margin:0">Toca el botón amarillo de arriba</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <div>
+        <p style="font-size:13px;font-weight:500;margin:0 0 2px">Ingresa la clave</p>
+        <p style="font-size:12px;color:var(--text-secondary);margin:0">Cópiala con el botón o escríbela a mano</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <div>
+        <p style="font-size:13px;font-weight:500;margin:0 0 2px">Guarda esta página</p>
+        <p style="font-size:12px;color:var(--text-secondary);margin:0">Añádela a favoritos o toma captura con la clave</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="text-align:center">
+    <div class="label" style="margin-bottom:10px">¿TIENES PREGUNTAS?</div>
+    <p style="font-size:13px;color:var(--text-secondary);margin:0 0 14px;line-height:1.5">Escríbenos directamente por WhatsApp y te ayudamos.</p>
+    <a href="https://wa.me/573157421718" target="_blank" class="wa">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="#fff" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.03h-.003a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 5.83 2.42 8.18 8.18 0 0 1 2.41 5.82c0 4.55-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.53.06-1.45-.72-2.4-1.29-3.36-2.92-.25-.44.25-.41.72-1.36.08-.17.04-.31-.03-.43-.08-.12-.56-1.34-.76-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.17 1.77 2.71 4.29 3.69 2.13.83 2.56.67 3.02.62.47-.05 1.47-.6 1.68-1.18.2-.58.2-1.07.14-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+      Escribir por WhatsApp
+    </a>
+  </div>
+
+  <p style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:20px">tumundomimundo.com · Estrategias informadas en integración sensorial</p>
+
+</div>
+<script>
+function copyText(text, iconId, msgId) {
+  navigator.clipboard.writeText(text).catch(function(){
+    var ta=document.createElement('textarea');
+    ta.value=text; document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); document.body.removeChild(ta);
+  });
+  var icon=document.getElementById(iconId);
+  var msg=document.getElementById(msgId);
+  if(icon){ icon.className='ti ti-check'; icon.style.color='#157c49'; }
+  if(msg){ msg.style.display='block'; }
+  setTimeout(function(){
+    if(icon){ icon.className='ti ti-copy'; icon.style.color=''; }
+    if(msg){ msg.style.display='none'; }
+  },2000);
+}
+</script>
+</body>
+</html>
